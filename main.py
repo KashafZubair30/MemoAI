@@ -5,7 +5,7 @@ def main_menu():
 
     while True:
 
-        print("\n=== Memo AI ===")
+        print("\n====== Memo AI ========")
         print("1. Upload Documents")
         print("2. View Documents")
         print("3. View Document Details")
@@ -72,7 +72,7 @@ def main_menu():
             break
 
         else:
-            print("Invalid choice. Please try again.")
+            print("Invalid choice. Please try again!.")
 
 
 if __name__ == "__main__":
